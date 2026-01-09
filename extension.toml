@@ -1,0 +1,9 @@
+id = "zed-react-snippets"
+name = "React Zed snippets"
+version = "1.0.0"
+schema_version = 1
+authors = ["Zafer AYAN <ozcanzaferayan@gmail.com>"]
+description = "JavaScript and TypeScript code snippets for React, Redux, React-Native and GraphQL in ES7+ with Babel plugin features"
+repository = "https://github.com/ozcanzaferayan/zed-react-snippets"
+
+snippets = "./snippets/tsx.json"
